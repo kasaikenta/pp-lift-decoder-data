@@ -1,0 +1,174 @@
+{
+  "status": "PASS",
+  "P": 27,
+  "n": 1458,
+  "k": 486,
+  "exact_distance": 14,
+  "archive_sha256": "627620087f69c07b7162eb1167760d266418e0434107ad4b6fe1ee90e7dea23c",
+  "archive_size": 236430,
+  "archive_audit": {
+    "schema": "cssdist.portable.v1",
+    "status": "PASS",
+    "kind": "certification",
+    "archive_sha256": "627620087f69c07b7162eb1167760d266418e0434107ad4b6fe1ee90e7dea23c",
+    "result": {
+      "schema": "cssdist.result.v1",
+      "status": "CERTIFIED_INTERVAL",
+      "n": 1458,
+      "k": 486,
+      "code_sha256": "b7f548b175895536c1f3d40274962a1b421f8c9ee7f0484fc2cc488957224792",
+      "campaign_sha256": "31a3803f74980d79d86c327800dda939b4c9c3c6504b33255a3da29198ad60c5",
+      "distance_lower_bound": 14,
+      "distance_upper_bound": 22,
+      "exact_distance": null,
+      "sector_bounds": {
+        "X": {
+          "lower": 14,
+          "upper": 29,
+          "witness": [
+            814,
+            964,
+            966,
+            967,
+            970,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1055,
+            1060,
+            1117,
+            1121,
+            1122,
+            1124,
+            1206,
+            1208,
+            1214,
+            1296,
+            1299,
+            1359,
+            1361,
+            1366,
+            1451,
+            1453,
+            1455,
+            1456
+          ]
+        },
+        "Z": {
+          "lower": 14,
+          "upper": 22,
+          "witness": [
+            876,
+            964,
+            965,
+            966,
+            969,
+            970,
+            971,
+            1026,
+            1117,
+            1118,
+            1119,
+            1122,
+            1123,
+            1277,
+            1362,
+            1364,
+            1365,
+            1449,
+            1450,
+            1453,
+            1454,
+            1455
+          ]
+        }
+      },
+      "cutoff": 13,
+      "all_required_shards_excluded": true,
+      "sector_exchange_used": false,
+      "effective_period": 1,
+      "nodes_in_recorded_attempts": 3644870,
+      "jobs": [
+        {
+          "sector": "X",
+          "shard": 0,
+          "attempts": 1,
+          "status": "excluded",
+          "receipt": "jobs/X/000000/attempt-000001/receipt.json",
+          "receipt_sha256": "cb14ae64a5bf1fb6fee3dbe8bfe0b3376c23957152c4177cbce1f34be15a0967",
+          "nodes": 416791
+        },
+        {
+          "sector": "X",
+          "shard": 1,
+          "attempts": 1,
+          "status": "excluded",
+          "receipt": "jobs/X/000001/attempt-000001/receipt.json",
+          "receipt_sha256": "ec32030bc15bfeddb68aa92f48a2437db9604ebd174593b3c6e22b01ad206077",
+          "nodes": 423847
+        },
+        {
+          "sector": "X",
+          "shard": 2,
+          "attempts": 1,
+          "status": "excluded",
+          "receipt": "jobs/X/000002/attempt-000001/receipt.json",
+          "receipt_sha256": "8e40e94d03ba0299690990d479c7239ac727bae1de57986f831c68324fa9a204",
+          "nodes": 429311
+        },
+        {
+          "sector": "X",
+          "shard": 3,
+          "attempts": 1,
+          "status": "excluded",
+          "receipt": "jobs/X/000003/attempt-000001/receipt.json",
+          "receipt_sha256": "f9223595fead6df54a3a2fd6d0ebe8e22e32a538215ca9ee8cb4da914015828f",
+          "nodes": 468719
+        },
+        {
+          "sector": "Z",
+          "shard": 0,
+          "attempts": 1,
+          "status": "excluded",
+          "receipt": "jobs/Z/000000/attempt-000001/receipt.json",
+          "receipt_sha256": "dcd39168e07cc961bceb84c2b803cc15a50554e4938f8767594004592be13190",
+          "nodes": 483021
+        },
+        {
+          "sector": "Z",
+          "shard": 1,
+          "attempts": 1,
+          "status": "excluded",
+          "receipt": "jobs/Z/000001/attempt-000001/receipt.json",
+          "receipt_sha256": "55b9abd3b0e881b7bcf373d10fdd3cf056813c9fe8c63638bd23eaf779d65632",
+          "nodes": 460908
+        },
+        {
+          "sector": "Z",
+          "shard": 2,
+          "attempts": 1,
+          "status": "excluded",
+          "receipt": "jobs/Z/000002/attempt-000001/receipt.json",
+          "receipt_sha256": "738e20115cd61321f4f58dc65c049bd3a73dd567824d16c27dbc5971da0d9667",
+          "nodes": 489431
+        },
+        {
+          "sector": "Z",
+          "shard": 3,
+          "attempts": 1,
+          "status": "excluded",
+          "receipt": "jobs/Z/000003/attempt-000001/receipt.json",
+          "receipt_sha256": "392cb520e95509b994c8489e93d815aa9c4a58af5a6eff396beb307fbb5cfbda",
+          "nodes": 472842
+        }
+      ],
+      "evidence_kind": "Completed exhaustive execution records, not per-node formal proof objects."
+    },
+    "executed_archived_code": false
+  },
+  "upper_witness_pair_checked": true,
+  "evidence_kind": "Audited exhaustive execution records plus explicit anticommuting logical witnesses; not a formal per-node proof trace."
+}

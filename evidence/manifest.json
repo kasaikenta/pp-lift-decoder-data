@@ -1,0 +1,43 @@
+{
+  "audit": {
+    "bound": 32,
+    "code_sha256": "a55170d01f50320892f8fa1adb2555493f106a012fabf5879033dd09042875a4",
+    "complete": true,
+    "coverage": {
+      "X": {
+        "frontier_digest": "8319729413517357992",
+        "frontier_seen": 1349690,
+        "leaves": 190061
+      },
+      "Z": {
+        "frontier_digest": "16943599386951144637",
+        "frontier_seen": 1174574,
+        "leaves": 184048
+      }
+    },
+    "cutoff": 31,
+    "observed_at": 1796280195.7678947
+  },
+  "compact_receipt_count": 374109,
+  "cutoff": 31,
+  "levels": [
+    2048,
+    16384,
+    131072,
+    1048576,
+    8388608
+  ],
+  "settings": {
+    "code_sha256": "a55170d01f50320892f8fa1adb2555493f106a012fabf5879033dd09042875a4",
+    "input_sha256": {
+      "X-aug.mat": "12614e86c589741cd1db65955ef32ef15015fa553bbc2e8e054d2a14b814eab7",
+      "X.mat": "eea56533af9da2a6dcb08eb33c4c10e5a0623a584552537a319b390186e85f26",
+      "Z-aug.mat": "496db133ffc789d9db3891d773d32619965294c2ea89ff2b949954b61ba302fc",
+      "Z.mat": "80e7859c8cbb8b2ef286c500a3f5acc09357bfe04b07fe00285680d56ffb7f30"
+    },
+    "lower": 32,
+    "solver_sha256": "78fcd4de60b836493cf53bae01bed0d6549e37217fc6e67fad0e9598396375f1",
+    "status": "lower_bound_reached",
+    "upper": 34
+  }
+}

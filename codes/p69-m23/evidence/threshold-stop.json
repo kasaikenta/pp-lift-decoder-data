@@ -1,0 +1,12 @@
+{
+  "audit_sha256": "7ecd6021f77b88bd7df7f6ead9a782c924ff169ee1f57e72e7a124ad90bd19f9",
+  "audited_cutoff": 29,
+  "code_sha256": "2fabb0114e96ad5f632139b17f482d708b1d6a337ba6328006cc4b21693baeca",
+  "completed_at": 1796216720.8749967,
+  "exact_distance": null,
+  "lower": 30,
+  "reason": "User requested stopping once audited d>=30",
+  "requested_lower_bound": 30,
+  "status": "audited_lower_bound_stop",
+  "upper": 46
+}

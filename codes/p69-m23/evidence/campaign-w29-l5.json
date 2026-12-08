@@ -1,0 +1,46 @@
+{
+  "code_sha256": "4c5c43a6515f01d59a7acd8060d21e0e2ab091875d9152bd357430422d55c899",
+  "config": {
+    "coset_pruning": true,
+    "cutoff": 29,
+    "generator_symmetry": true,
+    "large_capacity": true,
+    "native_profile": "css",
+    "period": 1,
+    "proposed_additions": true,
+    "sector_exchange_used": false,
+    "sectors": [
+      "X",
+      "Z"
+    ],
+    "shards": 524288,
+    "split_weight": 6,
+    "use_symmetry": true
+  },
+  "engine": {
+    "build_sha256": "f3738c009795390a33ab18dcbecf04d7af0a2ff834b56e4d933ed2c9417dae9b",
+    "executable_sha256": "aece7a83f6d799ecaaa374d871e35064203b0d037e4cdea2def482f8efa147d0",
+    "source_sha256": {
+      "common.hpp": "f9aba2086255b1f34b8f30744859c73dd7643aa6608dd9a92de7ba970d53bd0f",
+      "even_methods.inc": "8f902a0e4ffb93cf56201362be2946127a111ab278e5c702fcfb2642fbc157bb",
+      "exact.cpp": "93078b0a3a9fd405fd642265e4d985672ed782f7c1abf7dddcd3706d3cd525bf",
+      "symmetry.hpp": "f5ae23debace0458aa0bd4bc6a2ec7950327adc4d44877d2e5406e9f40a71b3a"
+    }
+  },
+  "environment": {
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "python": "3.14.10",
+    "system": "Linux"
+  },
+  "evidence_kind": "Completed exhaustive execution records; not a formal proof trace.",
+  "input_sha256": {
+    "X": "f0b4b9e1116053d958a56834924140650273d361319c1ccfab283de68133d62d",
+    "Z": "02a07fde558d84d17a1a674be2a2963b8268b17694519205a5e41ea56cd95706"
+  },
+  "schema": "cssdist.campaign.v1",
+  "symmetry_sha256": {
+    "X": "33ed69baeb986753afad3501d7d8bcded5f515900f8e38a10d205f347292b394",
+    "Z": "33ed69baeb986753afad3501d7d8bcded5f515900f8e38a10d205f347292b394"
+  }
+}

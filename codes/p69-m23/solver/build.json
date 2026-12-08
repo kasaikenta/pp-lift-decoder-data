@@ -1,0 +1,17 @@
+{
+  "executable_sha256": "aece7a83f6d799ecaaa374d871e35064203b0d037e4cdea2def482f8efa147d0",
+  "identity": {
+    "compiler": "/apps/t4/rhel9/free/gcc/14.2.0/bin/g++",
+    "compiler_version": "g++ (GCC) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "flags": [
+      "-O3",
+      "-std=c++17"
+    ],
+    "source_sha256": {
+      "common.hpp": "f9aba2086255b1f34b8f30744859c73dd7643aa6608dd9a92de7ba970d53bd0f",
+      "even_methods.inc": "8f902a0e4ffb93cf56201362be2946127a111ab278e5c702fcfb2642fbc157bb",
+      "exact.cpp": "93078b0a3a9fd405fd642265e4d985672ed782f7c1abf7dddcd3706d3cd525bf",
+      "symmetry.hpp": "f5ae23debace0458aa0bd4bc6a2ec7950327adc4d44877d2e5406e9f40a71b3a"
+    }
+  }
+}

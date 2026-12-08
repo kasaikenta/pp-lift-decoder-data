@@ -1,0 +1,61 @@
+{
+  "gf512_final_cutoffs": [
+    {
+      "code": "p27-m9",
+      "completed_shards": 8,
+      "cutoff": 13,
+      "status": "PASS",
+      "matched_fields": [
+        "status",
+        "effective_W",
+        "roots_completed",
+        "frontier_seen",
+        "frontier_owned",
+        "frontier_digest",
+        "common_nodes",
+        "nodes",
+        "shard",
+        "shards",
+        "split_weight"
+      ]
+    },
+    {
+      "code": "p54-m9",
+      "completed_shards": 8,
+      "cutoff": 15,
+      "status": "PASS",
+      "matched_fields": [
+        "status",
+        "effective_W",
+        "roots_completed",
+        "frontier_seen",
+        "frontier_owned",
+        "frontier_digest",
+        "common_nodes",
+        "nodes",
+        "shard",
+        "shards",
+        "split_weight"
+      ]
+    }
+  ],
+  "p69_common_prefix": {
+    "status": "PASS",
+    "cutoff": 29,
+    "replayed": [
+      {
+        "side": "Z",
+        "residue": 42760,
+        "modulus": 131072,
+        "owned_subtrees": 0
+      },
+      {
+        "side": "X",
+        "residue": 4298,
+        "modulus": 524288,
+        "owned_subtrees": 0
+      }
+    ],
+    "scope": "Common-prefix replay in both sectors; selected classes own no suffix subtrees."
+  }
+}

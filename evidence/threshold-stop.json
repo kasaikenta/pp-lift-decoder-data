@@ -1,0 +1,14 @@
+{
+  "observed_at": 1796280262.3840992,
+  "status": "threshold_confirmed",
+  "target_lower_bound": 32,
+  "bounds": [
+    32,
+    34
+  ],
+  "code_sha256": "a55170d01f50320892f8fa1adb2555493f106a012fabf5879033dd09042875a4",
+  "audit_job": "9666579",
+  "audit_observed_at": 1796280234.8394063,
+  "search_jobs_remaining": 0,
+  "active_owners": 0
+}

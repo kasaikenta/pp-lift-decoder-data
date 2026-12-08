@@ -1,0 +1,84 @@
+{
+  "P": 54,
+  "m": 9,
+  "field": "GF(512)",
+  "J": 2,
+  "L": 6,
+  "basis": "beta_i=zeta^i+zeta^(-i), i=1..9, ord(zeta)=19; beta_0=0",
+  "base_beta_indices_1_based_X0_X1_Z0_Z1": [
+    [
+      1,
+      2,
+      8,
+      1,
+      4,
+      3
+    ],
+    [
+      4,
+      3,
+      9,
+      6,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      1,
+      8,
+      2,
+      1
+    ],
+    [
+      2,
+      1,
+      6,
+      9,
+      3,
+      4
+    ]
+  ],
+  "shifts_X0_X1_Z0_Z1": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      5,
+      39,
+      26,
+      45
+    ],
+    [
+      0,
+      1,
+      1,
+      35,
+      35,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      4,
+      45,
+      45
+    ]
+  ],
+  "coefficient_formula": "At row position r and block column j, use beta_(base[s,j])^(2^(step*r)); nonzero symbol column position is r-shift[s,j] modulo P.",
+  "frobenius_step": 1,
+  "binary_coordinate": "qubit=9*(j*P+t)+i; i=0..8 is beta_(i+1)",
+  "n": 2916,
+  "k": 972,
+  "max_check_weight": 12,
+  "exact_distance": 16,
+  "code_fingerprint": "bd7405bb589982270e4808abaa6586be0e5384a08cbcd4a3d91a9d2c0e766db6"
+}

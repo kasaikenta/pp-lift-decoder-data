@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "observed_at": 1796280234.8394063,
+  "code_sha256": "a55170d01f50320892f8fa1adb2555493f106a012fabf5879033dd09042875a4",
+  "bounds": [
+    32,
+    34
+  ],
+  "exact_distance": null,
+  "verified_complete_cutoffs": [
+    29,
+    30,
+    31
+  ],
+  "verified_witness": {
+    "side": "X",
+    "weight": 34,
+    "support": [
+      3380,
+      3016,
+      2054,
+      320,
+      1152,
+      970,
+      2556,
+      1256,
+      892,
+      2134,
+      2082,
+      3590,
+      2758,
+      3408,
+      2446,
+      3798,
+      522,
+      2209,
+      545,
+      2469,
+      3168,
+      3558,
+      2911,
+      519,
+      2443,
+      2005,
+      1875,
+      1279,
+      1461,
+      3203,
+      2007,
+      2603,
+      3673,
+      2243
+    ],
+    "code_sha256": "a55170d01f50320892f8fa1adb2555493f106a012fabf5879033dd09042875a4"
+  },
+  "attempts_read_back": 653402,
+  "method": "Separate compute-job snapshot; revalidate compressed receipts, disjoint covers and witness against physical matrices"
+}

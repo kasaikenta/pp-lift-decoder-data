@@ -1,0 +1,21 @@
+{
+  "attempts_read_back": 313436,
+  "code_sha256": "2fabb0114e96ad5f632139b17f482d708b1d6a337ba6328006cc4b21693baeca",
+  "complete": true,
+  "coverage": {
+    "X": {
+      "frontier_digest": "3575607820627760158",
+      "frontier_seen": 1925962,
+      "leaves": 147518
+    },
+    "Z": {
+      "frontier_digest": "5666561419661106441",
+      "frontier_seen": 1860931,
+      "leaves": 145520
+    }
+  },
+  "cutoff": 29,
+  "native_engine_modified": false,
+  "redundant_checks": "XOR of each group of 23 original rows, both sectors; identical row spaces",
+  "search_code_sha256": "4c5c43a6515f01d59a7acd8060d21e0e2ab091875d9152bd357430422d55c899"
+}

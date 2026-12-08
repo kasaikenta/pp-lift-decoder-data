@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "code_sha256": "a55170d01f50320892f8fa1adb2555493f106a012fabf5879033dd09042875a4",
+  "n": 4056,
+  "k": 1352,
+  "max_column_weights": [
+    4,
+    4
+  ],
+  "verified_witness_weight": 34,
+  "weight31_coverage": {
+    "X": {
+      "leaves": 190061,
+      "frontier_seen": 1349690,
+      "frontier_digest": "8319729413517357992"
+    },
+    "Z": {
+      "leaves": 184048,
+      "frontier_seen": 1174574,
+      "frontier_digest": "16943599386951144637"
+    }
+  }
+}

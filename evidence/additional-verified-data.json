@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "p69-m23": {
+    "n": 9522,
+    "k": 3174,
+    "max_column_weight": [
+      4,
+      4
+    ],
+    "sha256": "2fabb0114e96ad5f632139b17f482d708b1d6a337ba6328006cc4b21693baeca",
+    "roots": 138,
+    "bounds": [
+      30,
+      46
+    ],
+    "coverage_w29": {
+      "X": {
+        "frontier_digest": "3575607820627760158",
+        "frontier_seen": 1925962,
+        "leaves": 147518
+      },
+      "Z": {
+        "frontier_digest": "5666561419661106441",
+        "frontier_seen": 1860931,
+        "leaves": 145520
+      }
+    }
+  },
+  "p27-m9": {
+    "n": 1458,
+    "k": 486,
+    "max_column_weight": [
+      4,
+      4
+    ],
+    "sha256": "b7f548b175895536c1f3d40274962a1b421f8c9ee7f0484fc2cc488957224792",
+    "roots": 54,
+    "exact_distance": 14,
+    "lower_bound_archive": "627620087f69c07b7162eb1167760d266418e0434107ad4b6fe1ee90e7dea23c"
+  },
+  "p54-m9": {
+    "n": 2916,
+    "k": 972,
+    "max_column_weight": [
+      4,
+      4
+    ],
+    "sha256": "bd7405bb589982270e4808abaa6586be0e5384a08cbcd4a3d91a9d2c0e766db6",
+    "roots": 54,
+    "exact_distance": 16,
+    "lower_bound_archive": "9597054d92636b5c83ecefbcb59f5709c398dbf42ff1abe31c2aa1ae4a1bf1c7"
+  }
+}
